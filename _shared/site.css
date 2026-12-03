@@ -250,3 +250,4 @@ footer .legal{margin-top:46px;padding-top:22px;border-top:1px solid color-mix(in
 .steps.timeline{grid-template-columns:repeat(4,1fr)}
 @media (max-width:980px){.steps.timeline{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.steps.timeline{grid-template-columns:1fr}}
+.info,.info *{min-width:0;overflow-wrap:anywhere}.contact-grid>*{min-width:0}
